@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **This project has moved to [iDaddyCz/ha-lg-webos-pip](https://github.com/iDaddyCz/ha-lg-webos-pip).** This repository is archived and no longer updated. Install the integration and the TV app from the new repository. The TV app there has the ID `io.github.idaddycz.lgwebospip`.
+
 # LG webOS PIP for Home Assistant
 
 Show a Home Assistant camera, or any video feed, as a **small picture-in-picture box on your LG TV**, on top of whatever you're watching: live TV, HDMI, Netflix, the home screen. Typical use: someone rings the doorbell and the door camera appears in the corner of the TV for 30 seconds.
